@@ -75,3 +75,4 @@ Under `%APPDATA%\Maxon` for the user profile, with application-wide license and 
 Cinema 4D and Redshift are trademarks of Maxon Computer GmbH. Windows is a trademark of Microsoft Corporation. This page documents release information for Cinema 4D 2025 on Windows and is not affiliated with or endorsed by Maxon.
 
 <!-- m:9349c6ede5 -->
+
